@@ -1,0 +1,66 @@
+
+========== R4 ==========
+intake@1                       route=ok
+test_designer@1                route=None
+format_check@1                 route=ok
+requirements_reviewer@1        route=None
+edge_case_reviewer@1           route=None
+reviews@1                      route=None
+gate@1                         route=revise
+test_designer@2                route=None
+format_check@2                 route=ok
+edge_case_reviewer@2           route=None
+requirements_reviewer@2        route=None
+reviews@2                      route=None
+gate@2                         route=revise
+test_designer@3                route=None
+format_check@3                 route=ok
+edge_case_reviewer@3           route=None
+requirements_reviewer@3        route=None
+reviews@3                      route=None
+gate@3                         route=publish
+publish@1                      route=None
+
+Drafts: 3
+Stop reason: approved
+Calls by agent: {'test_designer': 3, 'requirements_reviewer': 3, 'edge_case_reviewer': 3}
+Total calls: 9
+Total tokens: 23852
+Time: 14.654 s
+Revision transitions: 2
+Format correction transitions: 0
+Publication transitions: 1
+Feedback loop validation: OK
+
+========== R5 ==========
+intake@1                       route=ok
+test_designer@1                route=None
+format_check@1                 route=ok
+requirements_reviewer@1        route=None
+edge_case_reviewer@1           route=None
+reviews@1                      route=None
+gate@1                         route=revise
+test_designer@2                route=None
+format_check@2                 route=ok
+edge_case_reviewer@2           route=None
+requirements_reviewer@2        route=None
+reviews@2                      route=None
+gate@2                         route=revise
+test_designer@3                route=None
+format_check@3                 route=ok
+requirements_reviewer@3        route=None
+edge_case_reviewer@3           route=None
+reviews@3                      route=None
+gate@3                         route=publish
+publish@1                      route=None
+
+Drafts: 3
+Stop reason: approved
+Calls by agent: {'test_designer': 3, 'requirements_reviewer': 3, 'edge_case_reviewer': 3}
+Total calls: 9
+Total tokens: 19570
+Time: 11.787 s
+Revision transitions: 2
+Format correction transitions: 0
+Publication transitions: 1
+Feedback loop validation: OK

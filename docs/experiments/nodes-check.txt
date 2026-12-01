@@ -1,0 +1,20 @@
+========== INPUT ==========
+Content conversion: OK
+
+========== FORMAT VALIDATION ==========
+Valid test suite: OK
+Insufficient test cases: correctly rejected
+Duplicate IDs: correctly rejected
+Empty title: correctly rejected
+Empty steps: correctly rejected
+Invalid priority: correctly rejected
+Missing field: correctly rejected
+
+========== REPORT GENERATION ==========
+Approved report: OK
+Unapproved report: OK
+
+========== SUMMARY ==========
+Maximum drafts: 3
+API calls: 0
+Status: OK

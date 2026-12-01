@@ -1,0 +1,52 @@
+{
+  "B01": {
+    "id": "R1",
+    "system": "team",
+    "source": "R1-team.json"
+  },
+  "B02": {
+    "id": "R3",
+    "system": "team",
+    "source": "R3-team.json"
+  },
+  "B03": {
+    "id": "R2",
+    "system": "solo",
+    "source": "R2-solo.json"
+  },
+  "B04": {
+    "id": "R4",
+    "system": "solo",
+    "source": "R4-solo.json"
+  },
+  "B05": {
+    "id": "R5",
+    "system": "solo",
+    "source": "R5-solo.json"
+  },
+  "B06": {
+    "id": "R1",
+    "system": "solo",
+    "source": "R1-solo.json"
+  },
+  "B07": {
+    "id": "R5",
+    "system": "team",
+    "source": "R5-team.json"
+  },
+  "B08": {
+    "id": "R4",
+    "system": "team",
+    "source": "R4-team.json"
+  },
+  "B09": {
+    "id": "R3",
+    "system": "solo",
+    "source": "R3-solo.json"
+  },
+  "B10": {
+    "id": "R2",
+    "system": "team",
+    "source": "R2-team.json"
+  }
+}

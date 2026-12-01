@@ -1,0 +1,52 @@
+========== TEST CASE ==========
+{
+  "id": "TC-001",
+  "title": "Перевірка лінзи без дефектів",
+  "preconditions": "Система запущена",
+  "input_data": "Зображення лінзи без дефектів",
+  "steps": [
+    "Завантажити зображення",
+    "Запустити аналіз",
+    "Перевірити результат"
+  ],
+  "expected_result": "Дефекти не виявлено",
+  "priority": "high"
+}
+
+========== TEST SUITE ==========
+{
+  "test_cases": [
+    {
+      "id": "TC-001",
+      "title": "Перевірка лінзи без дефектів",
+      "preconditions": "Система запущена",
+      "input_data": "Зображення лінзи без дефектів",
+      "steps": [
+        "Завантажити зображення",
+        "Запустити аналіз",
+        "Перевірити результат"
+      ],
+      "expected_result": "Дефекти не виявлено",
+      "priority": "high"
+    }
+  ],
+  "assumptions": []
+}
+
+========== REVIEW ==========
+{
+  "approved": true,
+  "issues": [],
+  "summary": "Тест-кейс відповідає вимогам"
+}
+
+========== VALIDATION ==========
+Invalid priority: correctly rejected
+Missing fields: correctly rejected
+
+========== JSON SCHEMAS ==========
+TestCase: 7 fields
+TestSuite: 2 fields
+Review: 3 fields
+
+Status: OK

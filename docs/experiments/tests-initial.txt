@@ -1,0 +1,29 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /home/zh24a/ai-agents/lab03-mas/lens-testing-team/.venv/bin/python
+cachedir: .pytest_cache
+rootdir: /home/zh24a/ai-agents/lab03-mas/lens-testing-team
+configfile: pyproject.toml
+plugins: anyio-4.16.0, asyncio-1.5.0
+asyncio: mode=Mode.STRICT, debug=False, asyncio_default_fixture_loop_scope=session, asyncio_default_test_loop_scope=function
+collecting ... collected 8 items
+
+tests/unit/test_workflow.py::test_approved_on_first_round PASSED         [ 12%]
+tests/unit/test_workflow.py::test_revise_loop_then_approve PASSED        [ 25%]
+tests/unit/test_workflow.py::test_loop_is_bounded PASSED                 [ 37%]
+tests/unit/test_workflow.py::test_bad_format_returns_to_designer PASSED  [ 50%]
+tests/unit/test_workflow.py::test_short_request_is_rejected PASSED       [ 62%]
+tests/unit/test_workflow.py::test_invalid_format_is_bounded PASSED       [ 75%]
+tests/unit/test_nodes.py::test_duplicate_ids_are_detected PASSED         [ 87%]
+tests/unit/test_nodes.py::test_report_generation PASSED                  [100%]
+
+=============================== warnings summary ===============================
+.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py:119
+  /home/zh24a/ai-agents/lab03-mas/lens-testing-team/.venv/lib/python3.12/site-packages/a2a/utils/telemetry.py:119: DeprecationWarning: Legacy A2A tracing is deprecated and will be removed soon. Use a2a.plugins.otel.OpenTelemetryPlugin, or set OTEL_INSTRUMENTATION_A2A_SDK_ENABLED=false.
+    warnings.warn(
+
+tests/unit/test_workflow.py: 75 warnings
+  /home/zh24a/ai-agents/lab03-mas/lens-testing-team/.venv/lib/python3.12/site-packages/google/adk/telemetry/tracing.py:1477: DeprecationWarning: GOOGLE_GENAI_USE_VERTEXAI is deprecated, please use GOOGLE_GENAI_USE_ENTERPRISE instead
+    if is_enterprise_mode_enabled()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================== 8 passed, 76 warnings in 0.84s ========================

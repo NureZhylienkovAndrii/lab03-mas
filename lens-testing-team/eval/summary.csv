@@ -1,0 +1,3 @@
+system,runs,total_test_cases,average_test_cases,format_issues,average_drafts,total_llm_calls,average_llm_calls,total_tokens,average_tokens,total_seconds,average_seconds,total_quality,average_quality,maximum_quality,quality_percent
+team,5,20,4,0,1.8,27,5.4,59543,11908.6,39.094,7.819,6,1.2,10,60.0
+solo,5,21,4.2,0,1,5,1,7460,1492,15.421,3.084,7,1.4,10,70.0

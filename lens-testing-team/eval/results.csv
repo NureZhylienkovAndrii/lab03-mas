@@ -1,0 +1,11 @@
+id,system,test_cases,format_issues,assumptions,edge_approved,requirements_approved,drafts,stop_reason,llm_calls,tokens,seconds
+R1,team,3,0,2,True,True,1,approved,3,4613,3.969
+R1,solo,3,0,2,True,True,1,single_call,1,1327,2.529
+R2,team,4,0,4,True,True,1,approved,3,6588,4.915
+R2,solo,5,0,3,True,True,1,single_call,1,1666,3.336
+R3,team,4,0,3,True,True,1,approved,3,4920,3.769
+R3,solo,4,0,3,True,True,1,single_call,1,1388,3.303
+R4,team,5,0,3,True,True,3,approved,9,23852,14.654
+R4,solo,5,0,3,True,True,1,single_call,1,1619,3.164
+R5,team,4,0,3,True,True,3,approved,9,19570,11.787
+R5,solo,4,0,2,True,True,1,single_call,1,1460,3.089

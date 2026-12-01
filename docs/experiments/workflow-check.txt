@@ -1,0 +1,17 @@
+========== CONFIGURATION ==========
+Model: gemini-3.5-flash-lite
+Application: app
+
+========== ROOT WORKFLOW ==========
+Name: lens_testing_team
+Type: Workflow
+Max concurrency: 2
+
+========== WORKFLOW FACTORY ==========
+Independent workflow creation: OK
+
+========== SUMMARY ==========
+Workflow construction: OK
+Application initialization: OK
+API calls: 0
+Status: OK

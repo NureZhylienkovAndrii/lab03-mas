@@ -1,0 +1,53 @@
+========== UNBLINDED RESULTS ==========
+Sample   Request  System   Quality
+B01      R1       team            1
+B02      R3       team            1
+B03      R2       solo            1
+B04      R4       solo            1
+B05      R5       solo            2
+B06      R1       solo            1
+B07      R5       team            2
+B08      R4       team            1
+B09      R3       solo            2
+B10      R2       team            1
+
+========== SYSTEM COMPARISON ==========
+Metric                               Team         Solo
+runs                                5.000        5.000
+total_test_cases                   20.000       21.000
+average_test_cases                  4.000        4.200
+format_issues                       0.000        0.000
+average_drafts                      1.800        1.000
+total_llm_calls                    27.000        5.000
+average_llm_calls                   5.400        1.000
+total_tokens                    59543.000     7460.000
+average_tokens                  11908.600     1492.000
+total_seconds                      39.094       15.421
+average_seconds                     7.819        3.084
+total_quality                       6.000        7.000
+average_quality                     1.200        1.400
+maximum_quality                    10.000       10.000
+quality_percent                    60.000       70.000
+
+========== RELATIVE DIFFERENCES ==========
+llm_calls_ratio: 5.4
+tokens_ratio: 7.982
+time_ratio: 2.535
+quality_difference: -0.2
+
+========== PAIRED QUALITY ==========
+R1: Team=1, Solo=1, Result=tie
+R2: Team=1, Solo=1, Result=tie
+R3: Team=1, Solo=2, Result=solo
+R4: Team=1, Solo=1, Result=tie
+R5: Team=2, Solo=2, Result=tie
+Team wins: 0
+Solo wins: 1
+Ties: 4
+
+========== SAVED FILES ==========
+eval/evaluated-results.csv
+eval/summary.csv
+eval/summary.json
+API calls: 0
+Status: OK

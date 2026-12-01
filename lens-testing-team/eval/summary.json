@@ -1,0 +1,49 @@
+{
+  "systems": {
+    "team": {
+      "runs": 5,
+      "total_test_cases": 20,
+      "average_test_cases": 4,
+      "format_issues": 0,
+      "average_drafts": 1.8,
+      "total_llm_calls": 27,
+      "average_llm_calls": 5.4,
+      "total_tokens": 59543,
+      "average_tokens": 11908.6,
+      "total_seconds": 39.094,
+      "average_seconds": 7.819,
+      "total_quality": 6,
+      "average_quality": 1.2,
+      "maximum_quality": 10,
+      "quality_percent": 60.0
+    },
+    "solo": {
+      "runs": 5,
+      "total_test_cases": 21,
+      "average_test_cases": 4.2,
+      "format_issues": 0,
+      "average_drafts": 1,
+      "total_llm_calls": 5,
+      "average_llm_calls": 1,
+      "total_tokens": 7460,
+      "average_tokens": 1492,
+      "total_seconds": 15.421,
+      "average_seconds": 3.084,
+      "total_quality": 7,
+      "average_quality": 1.4,
+      "maximum_quality": 10,
+      "quality_percent": 70.0
+    }
+  },
+  "comparison": {
+    "llm_calls_ratio": 5.4,
+    "tokens_ratio": 7.982,
+    "time_ratio": 2.535,
+    "quality_difference": -0.2
+  },
+  "paired_quality": {
+    "team": 0,
+    "solo": 1,
+    "tie": 4
+  }
+}

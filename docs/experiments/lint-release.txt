@@ -1,0 +1,15 @@
+  ▸ uv sync --dev --extra lint
+Resolved 182 packages in 1ms
+   Building lens-testing-team @ file:///home/zh24a/ai-agents/lab03-mas/lens-testing-team
+      Built lens-testing-team @ file:///home/zh24a/ai-agents/lab03-mas/lens-testing-team
+Prepared 1 package in 186ms
+Uninstalled 1 package in 0.66ms
+Installed 1 package in 0.67ms
+ ~ lens-testing-team==1.0.0 (from file:///home/zh24a/ai-agents/lab03-mas/lens-testing-team)
+  ▸ uv run ruff check .
+All checks passed!
+  ▸ uv run ruff format . --check
+33 files already formatted
+  ▸ uv run codespell
+  ▸ uv run ty check .
+All checks passed!

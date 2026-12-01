@@ -1,0 +1,28 @@
+========== AGENTS ==========
+
+Agent: test_designer
+Model: gemini-3.5-flash-lite
+Output schema: TestSuite
+Output key: test_suite
+Temperature: 0.0
+Validation: OK
+
+Agent: edge_case_reviewer
+Model: gemini-3.5-flash-lite
+Output schema: Review
+Output key: edge_review
+Temperature: 0.0
+Validation: OK
+
+Agent: requirements_reviewer
+Model: gemini-3.5-flash-lite
+Output schema: Review
+Output key: requirements_review
+Temperature: 0.0
+Validation: OK
+
+========== SUMMARY ==========
+LLM agents: 3
+Unique output keys: OK
+API calls: 0
+Status: OK
