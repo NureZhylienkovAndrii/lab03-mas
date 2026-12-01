@@ -8,7 +8,7 @@
 - Автор: Жилєнков Андрій, група ПЗПІ-23-5
 - E-mail: andrii.zhylienkov@nure.ua
 - Ліцензія: MIT
-- Посилання на архів: буде додано після публікації.
+- Посилання на архів: https://drive.google.com/file/d/1fZa-lJejZ6Ehug6Hl26SayQ6QgSKghj3/view?usp=drive_link
 
 ## 2. Призначення
 
